@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Samyog Phuyal — Portfolio</title>
+
+  <!-- ===== Google Fonts ===== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+
+  <!-- ===== Font Awesome ===== -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- ===== Main Stylesheet ===== -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================================================
+       NAVBAR
+  ================================================ -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <!-- Logo / Brand -->
+      <a href="#hero" class="nav-logo">SP<span class="dot">.</span></a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="nav-links" id="navLinks">
+        <a href="#about"     class="nav-link">About</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#skills"    class="nav-link">Skills</a>
+        <a href="#projects"  class="nav-link">Projects</a>
+        <a href="#designs"   class="nav-link">Designs</a>
+        <a href="#services"  class="nav-link">Services</a>
+        <a href="#contact"   class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Dark / Light mode toggle -->
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <i class="fa-solid fa-sun"  id="iconSun"></i>
+          <i class="fa-solid fa-moon" id="iconMoon"></i>
+        </button>
+
+        <!-- Mobile hamburger -->
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ================================================
+       HERO SECTION
+  ================================================ -->
+  <section class="hero" id="hero">
+    <!-- Decorative blobs -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <div class="hero-content">
+      <p class="hero-greeting reveal">Hey there, I'm</p>
+      <h1 class="hero-name reveal">Samyog<br /><span class="name-accent">Phuyal</span></h1>
+
+      <!-- Typing effect wrapper -->
+      <div class="hero-roles reveal">
+        <span class="static-text">A&nbsp;</span>
+        <span class="typed-text" id="typedText"></span>
+        <span class="cursor">|</span>
+      </div>
+
+      <p class="hero-tagline reveal">"Brains, attitude, and a dash of sweetness."</p>
+
+      <div class="hero-btns reveal">
+        <a href="#projects" class="btn btn-primary">View Projects <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="#contact"  class="btn btn-outline">Contact Me</a>
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="scroll-indicator reveal">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       ABOUT SECTION
+  ================================================ -->
+  <section class="section about" id="about">
+    <div class="container">
+      <h2 class="section-title reveal">About <span class="accent">Me</span></h2>
+
+      <div class="about-grid">
+        <!-- Image / Avatar side -->
+         <!-- adding my profile image replacing avatar in about section  -->
+
+
+       <div class="about-img-wrap reveal">
+
+  <!-- Profile Image -->
+  <img src="profile.png" alt="Samyog Phuyal" class="about-avatar" />
+
+  <!-- Floating badges -->
+  <div class="badge badge-top">BCA Student</div>
+  <div class="badge badge-bottom"> Open to Work 🚀</div>
+
+</div>
+
+        <!-- Text side -->
+        <div class="about-text reveal">
+          <p class="about-intro">
+            Hi! I'm <strong>Samyog Phuyal</strong>, a BCA student at
+            <strong>Madan Bhandari Memorial College (MBMC)</strong>, affiliated with
+            Tribhuvan University. I'm passionate about building clean web experiences
+            and exploring the intersection of design and technology.
+          </p>
+          <p>
+            I enjoy crafting user-friendly interfaces, experimenting with
+            creative design tools, and constantly learning new things — from
+            algorithms to aesthetics. When I'm not coding, I'm probably designing
+            something in Canva & photoshop / Adobe illustrator / figma  or watching football highlights.
+          </p>
+
+          <!-- Fact cards -->
+          <div class="about-facts">
+            <div class="fact-card">
+              <i class="fa-solid fa-graduation-cap"></i>
+              <div>
+                <strong>BCA Running student </strong>
+                <span>MBMC, TU</span>
+              </div>
+            </div>
+            <div class="fact-card">
+              <i class="fa-solid fa-location-dot"></i>
+              <div>
+                <strong>Kathmandu, Nepal</strong>
+                <span>Available for Work </span>
+              </div>
+            </div>
+            <div class="fact-card">
+              <i class="fa-solid fa-heart"></i>
+              <div>
+                <strong>Interests</strong>
+                <span>Web Dev · Design · Digital marketing & Data Entry & System analyst </span>
+              </div>
+            </div>
+          </div>
+
+          <a href="#contact" class="btn btn-primary">Let's Talk <i class="fa-solid fa-paper-plane"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       EDUCATION SECTION
+  ================================================ -->
+  <section class="section education" id="education">
+    <div class="container">
+      <h2 class="section-title reveal">My <span class="accent">Education</span></h2>
+      <p class="section-sub reveal">The journey so far</p>
+
+      <!-- Timeline -->
+      <div class="timeline">
+
+        <!-- Timeline item 1 — current -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot current"></div>
+          <div class="timeline-card current-card">
+            <span class="tl-badge">Current</span>
+            <h3>Bachelor of Computer Applications (BCA)</h3>
+            <p class="tl-school">
+              <i class="fa-solid fa-building-columns"></i>
+              Madan Bhandari Memorial College (MBMC) — Tribhuvan University
+            </p>
+            <p class="tl-year"><i class="fa-solid fa-calendar"></i> 2023 — Present (3rd Semester)</p>
+            <p class="tl-desc">
+              Studying core subjects including Data Structures &amp; Algorithms,
+              Database Management, Statistics, and Web Technologies. Actively
+              involved in project-based learning and skill development.
+            </p>
+            <!-- Tags -->
+            <div class="tl-tags">
+              <span>DSA</span><span>DBMS</span><span>Web Tech</span><span>Statistics</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Timeline item 2 — SEE -->
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <h3>+2 Education Computer science </h3>
+            <p class="tl-school">
+              <i class="fa-solid fa-school"></i>
+              Ambition College, Nepal
+            </p>
+            <p class="tl-year"><i class="fa-solid fa-calendar"></i> Completed</p>
+            <p class="tl-desc">
+              Completed +2 with a focus on Computer Science and Mathematics,
+              laying the foundation for a career in technology.
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       SKILLS SECTION
+  ================================================ -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <h2 class="section-title reveal">My <span class="accent">Skills</span></h2>
+      <p class="section-sub reveal">Tools and technologies I work with</p>
+
+      <div class="skills-grid">
+
+        <!-- Skill Card — update % as you grow -->
+        <div class="skill-card reveal" data-skill="HTML5" data-pct="85">
+          <div class="skill-icon"><i class="fa-brands fa-html5"></i></div>
+          <div class="skill-info">
+            <div class="skill-meta">
+              <span>HTML5</span><span class="skill-pct">85%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal" data-skill="CSS3" data-pct="80">
+          <div class="skill-icon"><i class="fa-brands fa-css3-alt"></i></div>
+          <div class="skill-info">
+            <div class="skill-meta">
+              <span>CSS3</span><span class="skill-pct">80%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="80"></div></div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal" data-skill="JavaScript" data-pct="65">
+          <div class="skill-icon"><i class="fa-brands fa-js"></i></div>
+          <div class="skill-info">
+            <div class="skill-meta">
+              <span>JavaScript</span><span class="skill-pct">65%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="65"></div></div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal" data-skill="GitHub" data-pct="70">
+          <div class="skill-icon"><i class="fa-brands fa-github"></i></div>
+          <div class="skill-info">
+            <div class="skill-meta">
+              <span>GitHub</span><span class="skill-pct">70%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal" data-skill="Canva" data-pct="90">
+          <div class="skill-icon"><i class="fa-solid fa-palette"></i></div>
+          <div class="skill-info">
+            <div class="skill-meta">
+              <span>Canva</span><span class="skill-pct">100%</span>
+            </div>
+           <!-- for photoshop -->
+            <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal" data-skill="Photoshop" data-pct="85">
+          <div class="skill-icon"><i class="fa-solid fa-image"></i></div>
+          <div class="skill-info">
+            <div class="skill-meta">
+              <span>Photoshop</span><span class="skill-pct">85%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal" data-skill="VS Code" data-pct="75">
+          <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
+          <div class="skill-info">
+            <div class="skill-meta">
+              <span>VS Code</span><span class="skill-pct">95%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="95"></div></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       PROJECTS SECTION
+  ================================================ -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <h2 class="section-title reveal">My <span class="accent">Projects</span></h2>
+      <p class="section-sub reveal">Things I've built — more coming soon</p>
+
+      <div class="projects-grid">
+
+        <!-- Project Card 1 — Update with real details -->
+        <div class="project-card reveal">
+          <div class="project-top">
+            <div class="project-icon"><i class="fa-solid fa-keyboard"></i></div>
+            <div class="project-links">
+              <a href="#" class="proj-link" title="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="#" class="proj-link" title="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <h3>TypeSathi</h3>
+          <p>A full-stack typing practice platform supporting English and Nepali Unicode with real-time multiplayer functionality and user progress tracking.</p>
+          <div class="project-tags">
+            <span>Node.js</span><span>Express</span><span>React</span><span>MongoDB</span><span>Socket.IO</span>
+          </div>
+        </div>
+
+        <!-- Project Card 2 -->
+        <div class="project-card reveal">
+          <div class="project-top">
+            <div class="project-icon"><i class="fa-solid fa-building-columns"></i></div>
+            <div class="project-links">
+              <a href="#" class="proj-link" title="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="#" class="proj-link" title="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <h3>Banking Management System</h3>
+          <p>A database management project covering ER diagrams, normalization (UNF through 3NF), DFDs, and complete documentation for a banking workflow.</p>
+          <div class="project-tags">
+            <span>DBMS</span><span>SQL</span><span>ER Diagram</span>
+          </div>
+        </div>
+
+        <!-- Project Card 3 -->
+        <div class="project-card reveal">
+          <div class="project-top">
+            <div class="project-icon"><i class="fa-solid fa-users-gear"></i></div>
+            <div class="project-links">
+              <a href="#" class="proj-link" title="GitHub"><i class="fa-brands fa-github"></i></a>
+              <a href="#" class="proj-link" title="Live Demo"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+          </div>
+          <h3>HRMS Project</h3>
+          <p>Human Resource Management System built with PHP and MySQL, featuring employee management, payroll, and attendance tracking via XAMPP.</p>
+          <div class="project-tags">
+            <span>PHP</span><span>MySQL</span><span>HTML/CSS</span><span>XAMPP</span>
+          </div>
+        </div>
+
+        <!-- Project Card 4 — Placeholder -->
+        <div class="project-card placeholder-card reveal">
+          <div class="project-top">
+            <div class="project-icon"><i class="fa-solid fa-plus"></i></div>
+          </div>
+          <h3>More Coming Soon</h3>
+          <p>I'm always working on something new. Stay tuned for more projects as I continue to learn and build.</p>
+          <div class="project-tags">
+            <span>In Progress</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       DESIGNS / GALLERY SECTION
+       HOW TO ADD YOUR IMAGES:
+       1. Create a folder called "designs" inside your portfolio folder
+       2. Put all your design images inside it (JPG, PNG, WEBP)
+       3. For each image, copy one <div class="design-item"> block below
+       4. Change the src="designs/YOUR-FILE-NAME.jpg"
+       5. Change data-category to: social / poster / branding / other
+       6. Update the title and category label text
+  ================================================ -->
+  <section class="section designs" id="designs">
+    <div class="container">
+      <h2 class="section-title reveal">My <span class="accent">Designs</span></h2>
+      <p class="section-sub reveal">Graphic design work — built with creativity and Canva & photoshop </p>
+
+      <!-- Filter Buttons -->
+      <div class="filter-btns reveal">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="social">Social Media</button>
+        <button class="filter-btn" data-filter="poster">Posters</button>
+        <button class="filter-btn" data-filter="branding">Branding</button>
+        <button class="filter-btn" data-filter="other">Other</button>
+      </div>
+
+      <!-- Design Grid -->
+      <!-- =====================================================
+           ADD YOUR DESIGNS HERE
+           Copy any <div class="design-item ..."> block
+           and paste it. Update src, data-category, title, span.
+           ===================================================== -->
+      <div class="designs-grid" id="designsGrid">
+
+        <!-- ── SAMPLE ITEM 1 ── Replace with your real image -->
+        <div class="design-item reveal" data-category="social">
+          <!-- Change src to your image path, e.g. src="designs/facebook-post.jpg" -->
+          <img src="image1.png" alt="Social Media Post" loading="lazy" />
+          <div class="design-overlay">
+            <div class="design-info">
+              <h4>Social Media Post</h4>
+              <span>Social Media</span>
+            </div>
+            <button class="design-zoom" aria-label="View full size">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- ── SAMPLE ITEM 2 ── Replace with your real image -->
+        <div class="design-item reveal" data-category="poster">
+          <img src="image2.png" alt="Poster Design" loading="lazy" /> 
+          <div class="design-overlay">
+            <div class="design-info">
+              <h4>Event Poster</h4>
+              <span>Poster</span>
+            </div>
+            <button class="design-zoom" aria-label="View full size">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- ── SAMPLE ITEM 3 ── Replace with your real image -->
+        <div class="design-item reveal" data-category="branding">
+          <img src="image3 logo.png" alt="Logo Design" loading="lazy" />
+          <div class="design-overlay">
+            <div class="design-info">
+              <h4>Logo Design</h4>
+              <span>Branding</span>
+            </div>
+            <button class="design-zoom" aria-label="View full size">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- ── SAMPLE ITEM 4 ── Replace with your real image -->
+        <div class="design-item reveal" data-category="social">
+          <img src="image4.png" alt="Instagram post" loading="lazy" />
+          <div class="design-overlay">
+            <div class="design-info">
+              <h4>Instagram post </h4>
+              <span>Social Media</span>
+            </div>
+            <button class="design-zoom" aria-label="View full size">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- ── SAMPLE ITEM 5 ── Replace with your real image -->
+        <div class="design-item reveal" data-category="poster">
+          <img src="image5.png" alt="Flyer" loading="lazy" />
+          <div class="design-overlay">
+            <div class="design-info">
+              <h4>Promotional Flyer</h4>
+              <span>Poster</span>
+            </div>
+            <button class="design-zoom" aria-label="View full size">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </button>
+          </div>
+        </div>
+        <!-- Sample item 6 for Menu design -->
+          <div class="design-item reveal" data-category="Menu">
+          <img src="image6.png" alt="Menu Design" loading="lazy" />
+          <div class="design-overlay">
+            <div class="design-info">
+              <h4>Menu Design</h4>
+              <span>Menu</span>
+            </div>
+            <button class="design-zoom" aria-label="View full size">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </button>
+          </div>
+        </div>
+       
+
+
+        <!-- ── SAMPLE ITEM 7 ── Replace with your real image -->
+        <div class="design-item reveal" data-category="other">
+          <img src="https://placehold.co/600x500/7c6ff7/ffffff?text=Other+Design" alt="Other Design" loading="lazy" />
+          <div class="design-overlay">
+            <div class="design-info">
+              <h4>Creative Design</h4>
+              <span>Other</span>
+            </div>
+            <button class="design-zoom" aria-label="View full size">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- =====================================================
+             PASTE YOUR OWN ITEMS BELOW THIS LINE
+             Example:
+             <div class="design-item reveal" data-category="social">
+               <img src="designs/my-design.jpg" alt="My Design" loading="lazy" />
+               <div class="design-overlay">
+                 <div class="design-info">
+                   <h4>My Design Title</h4>
+                   <span>Social Media</span>
+                 </div>
+                 <button class="design-zoom" aria-label="View full size">
+                   <i class="fa-solid fa-magnifying-glass-plus"></i>
+                 </button>
+               </div>
+             </div>
+             ===================================================== -->
+
+      </div><!-- end .designs-grid -->
+    </div>
+  </section>
+
+  <!-- ================================================
+       LIGHTBOX (Fullscreen image preview)
+       This is controlled by JavaScript — don't edit
+  ================================================ -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-content">
+      <img src="" alt="" id="lightboxImg" />
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close">
+      <i class="fa-solid fa-xmark"></i>
+    </button>
+    <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous">
+      <i class="fa-solid fa-chevron-left"></i>
+    </button>
+    <button class="lightbox-next" id="lightboxNext" aria-label="Next">
+      <i class="fa-solid fa-chevron-right"></i>
+    </button>
+  </div>
+
+  <!-- ================================================
+       SERVICES SECTION
+  ================================================ -->
+  <section class="section services" id="services">
+    <div class="container">
+      <h2 class="section-title reveal">My <span class="accent">Services</span></h2>
+      <p class="section-sub reveal">What I can do for you</p>
+
+      <div class="services-grid">
+
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="fa-solid fa-laptop-code"></i></div>
+          <h3>Web Development</h3>
+          <p>Clean, responsive websites built with HTML, CSS, and JavaScript. From landing pages to full web apps — I bring your ideas to life in the browser.</p>
+          <ul class="service-list">
+            <li><i class="fa-solid fa-check"></i> Responsive design</li>
+            <li><i class="fa-solid fa-check"></i> Cross-browser compatible</li>
+            <li><i class="fa-solid fa-check"></i> Performance optimized</li>
+          </ul>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="fa-solid fa-pen-ruler"></i></div>
+          <h3>Graphic Design</h3>
+          <p>Eye-catching visuals, social media graphics, banners, and branding materials using Canva and design principles that communicate your message clearly.</p>
+          <ul class="service-list">
+            <li><i class="fa-solid fa-check"></i> Social media graphics</li>
+            <li><i class="fa-solid fa-check"></i> Posters &amp; banners</li>
+            <li><i class="fa-solid fa-check"></i> Brand identity</li>
+          </ul>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon"><i class="fa-solid fa-briefcase"></i></div>
+          <h3>Freelancing</h3>
+          <p>Available for short and long-term freelance projects. Dedicated, communicative, and committed to delivering quality work on time.</p>
+          <ul class="service-list">
+            <li><i class="fa-solid fa-check"></i> Flexible hours</li>
+            <li><i class="fa-solid fa-check"></i> Clear communication</li>
+            <li><i class="fa-solid fa-check"></i> On-time delivery</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       CONTACT SECTION
+  ================================================ -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <h2 class="section-title reveal">Get In <span class="accent">Touch</span></h2>
+      <p class="section-sub reveal">Have a project in mind? Let's talk!</p>
+
+      <div class="contact-grid">
+
+        <!-- Left — info & social -->
+        <div class="contact-info reveal">
+          <h3>Let's work together</h3>
+          <p>I'm currently open to freelance opportunities and collaborations. Whether you have a question, a project idea, or just want to say hi — my inbox is always open.</p>
+
+          <div class="contact-details">
+            <div class="contact-item">
+              <i class="fa-solid fa-envelope"></i>
+              <!-- Update with your real email -->
+              <span>samyogphuyal@036email.com</span>
+            </div>
+            <div class="contact-item">
+              <i class="fa-solid fa-location-dot"></i>
+              <span>Kathmandu, Nepal</span>
+            </div>
+          </div>
+
+          <!-- Social media icons -->
+          <div class="social-links">
+            <!-- Update hrefs with your real profiles -->
+            <a href="https://github.com/samyogp" class="social-btn" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/samyog-phuyal-b19919340?utm_source=share_via&utm_content=profile&utm_medium=member_android" class="social-btn" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="https://www.instagram.com/samyog.phuyal07?igsh=bHp3enFzanIxd2sw" class="social-btn" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.facebook.com/share/18jg4aiuRv/" class="social-btn" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          </div>
+        </div>
+
+        <!-- Right — form -->
+        <div class="contact-form-wrap reveal">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Samyog Phuyal" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="hello@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary full-width">
+              Send Message <i class="fa-solid fa-paper-plane"></i>
+            </button>
+            <!-- Success / error message placeholder -->
+            <p class="form-status" id="formStatus"></p>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================
+       FOOTER
+  ================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <a href="#hero" class="nav-logo">SP<span class="dot">.</span></a>
+        <p>&copy; <span id="year"></span> Samyog Phuyal. All rights reserved.</p>
+        <div class="footer-social">
+          <a href="https://github.com/samyogp" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/samyog-phuyal-b19919340?utm_source=share_via&utm_content=profile&utm_medium=member_android" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://www.instagram.com/samyog.phuyal07?igsh=bHp3enFzanIxd2sw" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+  <!-- ===== Main Script ===== -->
+  <script src="script.js"></script>
+</body>
+</html>
